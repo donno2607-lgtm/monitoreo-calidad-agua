@@ -5,7 +5,7 @@ Materia: Programación Orientada a Objetos | UVM Campus San Rafael-Reforma
 
 ## Integrantes del Equipo:
 * Donnovan Yahir Vargas Montoya (Scrum Master)
-* Cobos Moreno Heber (Product Owner)
+* Cobos Moreno Heber (scrum master)
 * Juan Manuel Millan Rosalino (Equipo de Desarrollo)
 
 ---
