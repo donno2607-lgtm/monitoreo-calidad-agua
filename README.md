@@ -1,29 +1,26 @@
 # Sistema de Monitoreo de Calidad del Agua (IoT Simulator)
 
-Proyecto Integrador - ODS 6: Agua limpia y saneamiento  
-Materia: Programación Orientada a Objetos | UVM Campus San Rafael-Reforma
+Proyecto Integrador POO, ODS 6: Agua limpia y saneamiento. UVM Campus San Rafael-Reforma.
 
-## Integrantes del Equipo:
-* Donnovan Yahir Vargas Montoya (Scrum Master)
-* Cobos Moreno Heber (scrum master)
-* Juan Manuel Millan Rosalino (Equipo de Desarrollo)
+**Equipo 2:** Donnovan Yahir Vargas Montoya (Scrum Master), Cobos Moreno Heber (Product Owner), Juan Manuel Millan Rosalino (Desarrollo).
 
----
+## Requisitos
+Python 3. No usa librerías externas.
 
-##  ¿De qué trata el proyecto?
-En esta segunda fase armamos la simulación de una red de sensores IoT para medir parámetros del agua (como pH y turbidez). La idea es aplicar todo lo visto en clase de POO: herencia, clases abstractas, polimorfismo, manejo de excepciones cuando algo falla y colecciones para procesar los datos de los sensores.
+## Ejecución
+Desde la carpeta principal:
 
-##  Estructura del Proyecto
-MonitoreoAgua_IoT/
-├── venv/
-├── config/
-├── src/
-│   ├── __init__.py
-│   ├── exceptions.py
-│   ├── models.py
-│   ├── manager.py
-│   └── main.py
-├── tests/
-│   └── test_models.py
-├── README.md
-└── requirements.txt
+    python3 main.py
+
+## Menú
+1. Leer todos los sensores (guarda el resultado en `auditoria.log`).
+2. Buscar un sensor por ID (PH-001, TURB-001, OX-001).
+3. Configurar los límites de un sensor.
+0. Salir.
+
+## Pruebas
+
+    python3 -m unittest src.tests.test_models src.tests.test_fase3 -v
+
+## Limitaciones
+Las lecturas son simuladas. Los límites se reinician al cerrar el programa. No expone una API.
